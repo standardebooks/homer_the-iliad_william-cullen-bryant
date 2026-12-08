@@ -31,15 +31,15 @@
 		<dc:title id="title">The Iliad</dc:title>
 		<meta property="file-as" refines="#title">Iliad, The</meta>
 		<dc:subject id="subject-1">Classical literature</dc:subject>
-		<dc:subject id="subject-2">Epic poetry, Greek--Translations into English</dc:subject>
-		<dc:subject id="subject-3">Achilles (Mythological character)</dc:subject>
-		<dc:subject id="subject-4">Trojan War</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85026706</meta>
+		<dc:subject id="subject-2">Epic poetry, Greek--Translations into English</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008103294</meta>
+		<dc:subject id="subject-3">Achilles (Mythological character)</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">no2015006387</meta>
+		<dc:subject id="subject-4">Trojan War</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh85137975</meta>
 		<meta property="schema:genre">Poetry</meta>
